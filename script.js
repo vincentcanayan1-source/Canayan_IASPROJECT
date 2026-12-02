@@ -99,7 +99,7 @@ function checkLock() {
     return true;
   }
 
-  msg.textContent = "Too many tries. Try again in " + secondsLeft + " seconds.";
+  msg.textContent = "";
   btn.disabled = false;
   clearInterval(timer);
   timer = null;
