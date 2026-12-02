@@ -99,7 +99,7 @@ function checkLock() {
     return true;
   }
 
-  msg.textContent = "";
+  msg.textContent = " ";
   btn.disabled = false;
   clearInterval(timer);
   timer = null;
