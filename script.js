@@ -1,4 +1,3 @@
-//max tries before locking
 const MAX_TRIES = 3;     
 const LOCK_MINUTES = 1;  
 
